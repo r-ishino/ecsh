@@ -182,9 +182,9 @@ dependencies = [
 
 [[package]]
 name = "aws-sdk-cloudwatchlogs"
-version = "1.154.0"
+version = "1.155.0"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "28ae4930d994890603595a7edd8facb473e060ba03ed8436903d24ae61dc8561"
+checksum = "651e483247281459661df3e71afb10a8d9093c46bfc5c781d98e4c8d94d7be0f"
 dependencies = [
  "arc-swap",
  "aws-credential-types",
@@ -208,9 +208,9 @@ dependencies = [
 
 [[package]]
 name = "aws-sdk-ecs"
-version = "1.148.0"
+version = "1.149.0"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "d1eb607f37350cbd126ca0a51882ee1dc272de70743238285bb823e46bee0a85"
+checksum = "2df648996c985f075db25dcab8986fdfc82f11613aa8eb57b0f6edffe0014490"
 dependencies = [
  "arc-swap",
  "aws-credential-types",
